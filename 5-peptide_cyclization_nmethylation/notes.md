@@ -1,1 +1,5 @@
+Computational peptidomimetic profiling in RDKit: quantifying how head-to-tail cyclization and backbone N-methylation shift the physicochemical space of a model hexapeptide (FLVAGP).
+​Linear peptides face severe passive membrane permeability barriers due to high Topological Polar Surface Area (TPSA), exposed amide hydrogen-bond donors, and high conformational entropy. Modeling two classic medicinal chemistry modifications illustrates how macrocyclic peptides bridge the gap toward small-molecule-like permeability:
+​1. Head-to-Tail Macrocyclization: Eliminating the N- and C-terminal charges reduces TPSA, cuts H-bond donors (7 → 5), and sharply restricts rotatable bonds—pre-organizing the backbone into a rigid ring.
+​2. Backbone N-Methylation: Methylating three solvent-exposed amide nitrogens further lowers H-bond donors (5 → 2) and increases lipophilicity (cLogP), reducing the desolvation energy penalty required to cross lipid bilayers—the same structural principle behind orally bioavailable cyclic peptides like Cyclosporine A.
 
